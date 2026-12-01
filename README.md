@@ -8,9 +8,6 @@ This is a personal blog about StreetGP, a motorbike concept culture where small 
 bikes are built to look like a MotoGP-style race bike. This blog explains which bikes are valid, 
 and the "kamote" label that always sticks to the community.
 
------ I am Cris Manuel A. Mataya, the author of this blog.
-
-
 PAGE SECTIONS
 ========
 - in this one you will see the sections and description about the blog
@@ -27,7 +24,7 @@ THE "KAMOTE" PROBLEM? - the slang label of the member of this community
 
 MY TAKE - my view on the STGP community
 
-FOOTER - source and images credits
+FOOTER - about author 
 
 BUILT WITH HTML
 ============
